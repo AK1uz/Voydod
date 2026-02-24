@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: "Inter", serif;
+}
+.box1{
+    font-size: 50px;
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 0 01.5rem rgb(0, 42, 255);
+    border: 2px dashed rgb(21, 21, 255);
+    color: rgb(4, 0, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+}
+.box1:hover{
+   cursor: pointer;
+}
+.per{
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.h1{
+    font-size: 100px;
+    margin-top: 20px;
+    color: rgb(0, 42, 255);
+    text-align: center;
+    text-shadow: 0 0 1.5rem rgb(0, 42, 255);
+}
+body{
+    background-color: black;
+}
+.box2{
+    font-size: 50px;
+    width: 200px;
+    height: 200px;
+    border: 2px dashed rgb(247, 0, 255);
+    color: rgb(247, 0, 255);
+    box-shadow:  0 0 1.5rem rgb(247, 0, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+}
+.box2:hover{
+    cursor: pointer;
+    background-color: rgb(247, 0, 255);
+    color: rgb(0, 42, 255);
+    text-shadow: 0 0 1rem rgb(0, 42, 255);
+    transition: 1s;
+}
+.span1{
+    color: rgb(247, 0, 255);
+    text-shadow: 0 0 1.5rem rgb(247, 0, 255);
+}
+.span2{
+  color: rgb(0, 42, 255);
+  text-shadow: 0 0 1.5rem rgb(0, 42, 255);
+}
+.box1:hover{
+    cursor: pointer;
+    background-color: rgb(0, 42, 255);
+    color: rgb(247, 0, 255);
+    text-shadow: 0 0 1rem rgb(247, 0, 255);
+    transition: 1s;
+}
